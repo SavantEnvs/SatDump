@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-meteor-lrpt-cadu
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_meteor_lrpt_cadu
+    libfuzzer: true
+    timeout: 30

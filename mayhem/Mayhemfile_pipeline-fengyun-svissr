@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-fengyun-svissr
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_fengyun_svissr
+    libfuzzer: true
+    timeout: 30

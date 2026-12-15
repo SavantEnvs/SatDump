@@ -1,0 +1,9 @@
+project: savantenvs/SatDump
+target: pipeline-inmarsat-stdc-frm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pipeline-inmarsat-stdc-frm/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_inmarsat_stdc_frm
+    libfuzzer: true
+    timeout: 30

@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-elektro-lrit-cadu
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_elektro_lrit_cadu
+    libfuzzer: true
+    timeout: 30

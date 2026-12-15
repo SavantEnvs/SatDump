@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-aqua-db-cadu
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_aqua_db_cadu
+    libfuzzer: true
+    timeout: 30
