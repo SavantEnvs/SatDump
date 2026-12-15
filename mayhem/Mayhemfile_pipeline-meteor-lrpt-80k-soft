@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-meteor-lrpt-80k-soft
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_meteor_lrpt_80k_soft
+    libfuzzer: true
+    timeout: 30

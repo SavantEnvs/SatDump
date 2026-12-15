@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-noaa-hrpt-frames
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_noaa_hrpt_frames
+    libfuzzer: true
+    timeout: 30

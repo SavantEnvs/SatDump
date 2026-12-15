@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-npp-hrd-cadu
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_npp_hrd_cadu
+    libfuzzer: true
+    timeout: 30
