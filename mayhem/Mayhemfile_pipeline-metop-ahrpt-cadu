@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-metop-ahrpt-cadu
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_metop_ahrpt_cadu
+    libfuzzer: true
+    timeout: 30
