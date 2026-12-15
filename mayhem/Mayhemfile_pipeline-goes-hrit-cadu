@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-goes-hrit-cadu
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_goes_hrit_cadu
+    libfuzzer: true
+    timeout: 30

@@ -1,0 +1,9 @@
+project: savantenvs/SatDump
+target: product
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/product/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_product
+    libfuzzer: true
+    timeout: 10

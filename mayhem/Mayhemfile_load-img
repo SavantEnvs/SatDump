@@ -1,0 +1,9 @@
+project: savantenvs/SatDump
+target: load-img
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/load-img/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_load_img
+    libfuzzer: true
+    timeout: 10
