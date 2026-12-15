@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-geonetcast-bbframe
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_geonetcast_bbframe
+    libfuzzer: true
+    timeout: 30

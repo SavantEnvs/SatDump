@@ -1,0 +1,9 @@
+project: savantenvs/SatDump
+target: pipeline-proba1-cadu
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pipeline-proba1-cadu/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_proba1_cadu
+    libfuzzer: true
+    timeout: 30

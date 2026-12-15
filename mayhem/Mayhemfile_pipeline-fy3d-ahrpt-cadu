@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-fy3d-ahrpt-cadu
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_fy3d_ahrpt_cadu
+    libfuzzer: true
+    timeout: 30

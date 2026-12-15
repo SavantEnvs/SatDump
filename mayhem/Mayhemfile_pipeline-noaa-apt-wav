@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-noaa-apt-wav
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_noaa_apt_wav
+    libfuzzer: true
+    timeout: 30

@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-inmarsat-stdc-frm
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_inmarsat_stdc_frm
+    libfuzzer: true
+    timeout: 30

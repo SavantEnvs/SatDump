@@ -1,0 +1,6 @@
+project: savantenvs/SatDump
+target: pipeline-goes-gvar
+cmds:
+  - cmd: /mayhem/fuzz_pipeline_goes_gvar
+    libfuzzer: true
+    timeout: 30

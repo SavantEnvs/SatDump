@@ -1,0 +1,8 @@
+# Per-Dockerfile ignore file (BuildKit prefers it over the root .dockerignore). Upstream's root
+# .dockerignore drops .git, but the commit image must carry the full history, so this file
+# replaces it for mayhem/Dockerfile: keep everything except local build output and editor cruft.
+build/
+mayhem/build-*/
+**/.DS_Store
+*.swp
+*~
